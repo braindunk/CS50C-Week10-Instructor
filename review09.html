@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Midterm Review 9: JavaScript + OpenLayers</title>
+    <style>
+    #mymap {
+      width:100%;
+      height:300px;
+    }
+    </style>
+  </head>
+  <body>
+    <!-- container with id to hold visible map -->
+    <div id="mymap"></div>
+
+    <!-- load OpenLayers JavaScript library -->
+    <script src="https://openlayers.org/api/OpenLayers.js"></script>
+      
+    <!-- custom script -->
+    <script>
+      function initMap() {
+        // 1. draw the map in an id-based html element
+        let map = new OpenLayers.Map("mymap");
+
+        // 2. add an openstreetmap layer
+        map.addLayer( new OpenLayers.Layer.OSM() );
+
+        // 3. define the center point long + lat
+        let coords = new OpenLayers.LonLat( -122.7238985, 38.454922)
+          .transform(
+            new OpenLayers.Projection("EPSG:4326"), // transform from WGS 1984
+            map.getProjectionObject() // to Spherical Mercator Projection
+          );
+
+        // 4. center map at zoom level 16
+        map.setCenter (coords, 16);
+      }
+
+      initMap();
+    </script>
+  </body>
+</html>

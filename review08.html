@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Midterm Review 8: JavaScript + Google Map API</title>
+        <!-- you need an api key to use google maps if
+             you want to see the map displayed properly -->
+        <style>
+        #mymap {
+            width:100%;
+            height:300px;
+        }
+        </style>
+    </head>
+    <body>
+        <!-- container with id to hold visible map -->
+        <div id="mymap"></div>
+        
+        <!-- custom initMap script -->
+        <script>
+            function initMap() {
+                // 1. define the center point lat + long
+                var coords = {
+                    lat: 38.454922,
+                    lng: -122.7238985
+                };
+                // 2. draw the map in an id-based html element, centered at zoom level 12
+                var map = new google.maps.Map(
+                  document.getElementById('mymap'), 
+                  {zoom: 12, center: coords}
+                );
+            }
+        </script>
+        <!-- load google maps api javascript -->
+        <script async defer
+            src="https://maps.googleapis.com/maps/api/js?key=&callback=initMap">
+    </script>
+    </body>
+</html>

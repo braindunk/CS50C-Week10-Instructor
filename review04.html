@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Midterm Review 4: JavaScript Arrays</title>
+    </head>
+    <body>
+
+        <script>
+            // array values are lists of individual values
+            // separated by commas. array contained in square brackets
+            var myArray = [ "red", "blue", "green" ];
+            // arrays have a length property
+            console.log( myArray.length );
+            // the first element in an array is [0] because is zero-indexed
+            for( var i = 0; i < myArray.length; i++) {
+                // to access one element value in an array
+                // put integer for position/index of element
+                // inside square brackets after variable
+                document.write( '<p>' + myArray[ i ] + '</p>' ); 
+            }
+        </script>
+    </body>
+</html>

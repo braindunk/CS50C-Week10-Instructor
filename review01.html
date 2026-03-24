@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Midterm Review 1: JavaScript + jQuery</title>
+        <!-- we use the script html element to hold js -->
+        
+        <!-- load jQuery before calling it with $ or jQuery -->
+        <script src="https://code.jquery.com/jquery-3.3.1.min.js"></script>
+        
+        <!-- scripts in the head load before the body is drawn -->
+        <script>
+            // single-line js comments look like this
+            /* multi-line js comments start with slash and asterisk
+                and close with an asterisk and a slash */
+            // dot notation in js lets us access properties + methods (functions)
+            // of the objects we call preceding the period
+            // common objects in js include:
+            // window is the current browser window we are in
+            // document is current webpage
+            // navigator is browser app itself
+            // so window.alert runs the alert method inside our current window
+            window.alert("Hello");
+            
+        </script>
+        
+        <!-- custom external javascript file -->
+        <script src="script.js"></script>
+    </head>
+    <body>
+        <p id="demo">A demo paragraph.</p>
+        <!-- scripts in the body load after the elements that precede the script in the body -->
+        <script>
+            /* global $ */
+            // we want to use js to access and change the content
+            // of an html element that has an ID attribute
+            // use dot notation to find the element by referring to document
+            document.getElementById('demo').innerHTML = "What?";
+            // if we want to do the same thing, change the contents but
+            // using jQuery to do so, we can ask jQuery to 
+            // find element by its ID using css selector notation #demo
+            $('#demo').text('New stuff');
+            // to insert html markup instead of plain text use html()
+            $('#demo').html('<span>Added a span</span>');
+            
+        </script>
+    </body>
+</html>

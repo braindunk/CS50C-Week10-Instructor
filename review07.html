@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Midterm Review 7: JavaScript Object Values</title>
+    </head>
+    <body>
+
+        <script>
+            // only two ways curly braces are used:
+            // 1: to hold a block of code if() {}
+            //    function() {} for() {}
+            // 2: to hold an object value composed of
+            //    individually named elements aka properties
+            var myData = {
+                "name": "Joe",
+                "address": "Home",
+                "phone": "123-4567",
+                "nested": {
+                  "subproperty":15
+                }
+            };
+            // myData holds an object value with 3 properties
+            // name, address, phone
+            // we use dot notation to access the named values
+            // myData.phone retrieves the value associated with
+            // "phone" inside the curlies
+            alert( myData.phone ); 
+            alert( myData.nested.subproperty);
+        </script>
+    </body>
+</html>

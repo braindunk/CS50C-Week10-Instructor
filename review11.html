@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Midterm Review 11: jQuery + jQuery UI Plugin</title>
+        <!-- 1. to use jquery and jquery ui (or any jquery plugin
+             we have to load first the jquery library -->
+        <script src="https://code.jquery.com/jquery-3.3.1.min.js"></script>
+         <!-- 2. load all required files, js and other possibly needed
+              by the plugin (1 css file for jquery ui) -->
+        <script src="https://code.jquery.com/ui/1.12.1/jquery-ui.min.js"></script>
+        <link rel="stylesheet" href="https://code.jquery.com/ui/1.12.1/themes/base/jquery-ui.css">
+    </head>
+    <body>
+        <p id="myp">I am #myp</p>
+        <p id="mydrag">I am #mydrag</p>
+        <script>
+            /* global $ */
+            // core jquery click() method attaches
+            // a block of code to run when user clicks on it
+            // the block of code is given to jquery inside
+            // an anonymous function - one with no name
+            $('#myp').click(
+                function() {
+                    //inside here is code that runs when click happens
+                    alert("Hello!");
+                }
+            );
+            
+            // jquery ui draggable() method makes element(s)
+            // user-draggable
+            // to call any jquery plugin's method
+            // we first use jquery $() to find element(s)
+            // then with dot notation we pass those found
+            // elements to the custom method the plugin defines
+            // 1: $('#mydrag')
+            // 2: .draggable()
+            $('#mydrag').draggable();
+
+            $( "#myp" ).droppable(
+              {
+                drop: function( event, ui ) {
+                  $(this).addClass( "dropped-on" );
+                  console.log(event);
+                  console.log(ui);
+                  ui.draggable.css('background-color','red');
+              }
+            });
+        </script>
+    </body>
+</html>

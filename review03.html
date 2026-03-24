@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Midterm Review 3: JavaScript Control Structures</title>
+    </head>
+    <body>
+
+        <script>
+            // declare named container to hold a value: variable
+            var x = 11;
+            let y = 5;
+            const z = 1; // const doesn't allow changes to the value 
+            
+            // ask a question with an if condition statement
+            if (x == 10) {
+                // console object in browser can be used to output info
+                console.log('X is equal to ten');
+            } else {
+                // code in else clause curlies runs when answer to question
+                // asked in if() is false/no
+                console.log('X is not equal to ten');
+            }
+            
+            // while statement repeats a block of code as long as
+            // the condition/question we ask is true
+            while ( y != 20 ) {
+                console.log( 'the value in y is ' + y );
+                y = y + 1; // same as y++ because ++ is increment operator
+            }
+            
+            // besides the while conditional loop
+            // we also have the for loop
+            // takes 3 different parameters, expressions
+            // 1: definition of variable to use as a counter
+            // 2: condition to test if the loop should run
+            // 3: operation to perform on our counter var after each time the loop runs
+            // each of these is separated by a semicolon
+            for ( var c = 1; c < 11; c++ ) {
+                // access current web document and write into it
+                document.write('<p>' + c + '</p>');
+            }
+            
+        </script>
+    </body>
+</html>

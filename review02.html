@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Midterm Review 2: Built-in jQuery Functions/Methods</title>
+        <!-- load jQuery before you call $ in your code -->
+        <script src="https://code.jquery.com/jquery-3.3.1.min.js"></script>
+    </head>
+    <body>
+        <p>Paragraph 1</p>
+        <p>Paragraph 2</p>
+        <button onclick="myThing();">Click Me</button>
+        <script>
+            /* global $ */
+            // how to create a named block of code in js
+            // what we call a "function"
+            function myThing() {
+                // inside the curlies is the code that
+                // belongs to our function and this code
+                // will only run when the function is called
+                // by its name: myThing();
+                // use jquery to add more content to end of element(s)
+                $('p').append(" more info!");
+                // use jquery to apply css property value to element(s)
+                $('p').css('color', 'blue');
+                // use jquery to toggle (add or remove) a class value
+                $('p').toggleClass('myclass');
+            }
+            
+        </script>
+    </body>
+</html>
